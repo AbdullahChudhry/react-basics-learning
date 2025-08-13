@@ -1,0 +1,87 @@
+.card .card-image {
+  max-width: 60%;
+  height: auto;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+.card {
+  border: 1px solid hsl(0, 2%, 45%);
+  border-radius: 10px;
+  box-shadow: 5px 5px hsla(0, 0%, 0%, 0.145);
+  text-align: center;
+  margin: 10px;
+  padding: 5px 10px;
+  max-width: 250px;
+  display: inline-block;
+}
+.card .card-title {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: hsl(0, 0%, 20%);
+}
+.card .card-text {
+  font-family: Arial, sans-serif;
+  color: hsl(0, 0%, 31%);
+}
+.button {
+  background-color: hsl(200, 100%, 50%);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  margin: 10px;
+  cursor: pointer;
+}
+.student {
+  border: 1px solid hsl(0, 0%, 50%, 0.8);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 0.8rem;
+}
+.student p {
+  margin: 0;
+  padding: 0 5px;
+}
+.list-category {
+  font-size: 2.5em;
+  font-weight: bold;
+  color: hsl(0, 0%, 20%);
+  margin-bottom: 10px;
+  text-align: center;
+  border: 3px solid;
+  border-radius: 5px;
+  background-color: hsl(185, 100%, 50%);
+}
+.list-items li {
+  font-size: 2em;
+  list-style: none;
+  color: hsl(0, 0%, 25%);
+  text-align: center;
+  margin: 0;
+}
+.list-items li:hover {
+  color: hsl(0, 0%, 45%);
+  cursor: pointer;
+}
+
+body{
+  margin: 1rem 10px;
+  padding: 5px 10px;
+}
+p{
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+input{
+  padding: 5px 10px;
+  font-size: 1.5rem;
+
+}
+select{
+  padding: 5px 10px;
+}
+textarea{
+  padding: 15px 10px;
+}
+h2{
+  text-align: center;
+}
