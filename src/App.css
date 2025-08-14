@@ -1,0 +1,31 @@
+.updateArrarybtn{
+      background-color: hsl(200, 100%, 50%);
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+input[type="text"]{
+    margin: 0 5px;
+padding: 2px;
+font-size: 1rem;}
+
+input[type="number"]{
+    margin: 0 5px;
+padding: 2px;
+font-size: 1rem;}
+
+li{
+    cursor: pointer;
+}
+.updateArrObjbtn{
+    background-color: hsl(200, 100%, 50%);
+  color: white;
+  padding: 7px 14px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+  

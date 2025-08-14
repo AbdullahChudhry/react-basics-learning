@@ -23,9 +23,9 @@ export default function UpdateObject() {
         <>
             <div>
                 <p>your favt car is : {car.year} {car.make} {car.model}</p>
-                <input type="number" value={car.year} onChange={handleYearChange} />
-                <input type="text" value={car.make} onChange={handleMakeChange} />
-                <input type="text" value={car.model} onChange={handleModelChange} />
+                <input type="number" value={car.year} onChange={handleYearChange} /><br />
+                <input type="text" value={car.make} onChange={handleMakeChange} /><br />
+                <input type="text" value={car.model} onChange={handleModelChange} /><br />
             </div>
 
         </>

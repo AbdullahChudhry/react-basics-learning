@@ -10,6 +10,8 @@ import ProfilePicture from "./ProfilePicture";
 import MyComponent from "./MyComponent";
 import Updater from "./Updater";
 import UpdateObject from "./UpdateObject";
+import UpdateArrayState from "./UpdateArrayState";
+import ArrayObjectStateChange from "./ArrayObjectStateChange";
 
 export default function App() {
   const fruits = [
@@ -64,7 +66,12 @@ export default function App() {
       <br />
       <h2>----Example of how to update the state of an object----</h2>
       <UpdateObject />
-
+      <br />
+      <h2>Example of how to update the state of an array</h2>
+      <UpdateArrayState />
+      <br />
+      <h2>----how to update the state of both object and array----</h2>
+      <ArrayObjectStateChange />
     </>
   );
 }
